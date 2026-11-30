@@ -416,14 +416,14 @@ window.FINANCE_RADAR = {
   ],
   "status": {
     "daily": {
-      "state": "ok",
-      "attemptedAt": "2026-11-29T14:38:19Z",
-      "message": "arXiv metadata refreshed"
+      "state": "error",
+      "attemptedAt": "2026-11-30T17:33:32Z",
+      "message": "公开文献源暂不可用或候选不足 (ValueError)"
     },
     "weekly": {
-      "state": "ok",
-      "attemptedAt": "2026-11-23T16:38:32Z",
-      "message": "Weekly paper sample and project attention refreshed"
+      "state": "error",
+      "attemptedAt": "2026-11-30T17:33:32Z",
+      "message": "周度来源采集未完整成功 (ValueError)"
     }
   },
   "sources": {
