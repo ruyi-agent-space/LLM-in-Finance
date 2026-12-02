@@ -417,12 +417,12 @@
   "status": {
     "daily": {
       "state": "error",
-      "attemptedAt": "2026-11-30T17:33:32Z",
-      "message": "公开文献源暂不可用或候选不足 (ValueError)"
+      "attemptedAt": "2026-12-02T00:33:30Z",
+      "message": "公开文献源暂不可用或候选不足 (HTTPError)"
     },
     "weekly": {
       "state": "error",
-      "attemptedAt": "2026-11-30T17:33:32Z",
+      "attemptedAt": "2026-12-02T00:33:30Z",
       "message": "周度来源采集未完整成功 (ValueError)"
     }
   },
