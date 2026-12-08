@@ -137,32 +137,32 @@
     }
   },
   "daily": {
-    "selectedAt": "2026-12-07T17:40:46Z",
+    "selectedAt": "2026-12-08T17:18:18Z",
     "methodology": "公开 arXiv 查询最近更新的至多100篇候选；仅保留近90日更新、金融主题须在标题出现，或在q-fin分类摘要出现至少2种金融关键词；语言模型须在标题出现或摘要提及至少2次，并含评测/实证/代码等摘要信号的文献。排序=标题主题匹配（0–6）+验证关键词（0–4）+90日新近度（0–2）；同一方向最多2篇。规则分数不是质量、引用量或投资价值，原文结论未自动验证。",
     "items": [
       {
-        "id": "2612.03979",
-        "title": "Financial News and Next-Day Equity Returns: A Controlled Study of Text Representations, Automatic News Selection, and LLM Forecasts",
-        "url": "https://arxiv.org/abs/2612.03979",
-        "publishedAt": "2026-12-02T15:08:01Z",
-        "updatedAt": "2026-12-02T15:08:01Z",
+        "id": "2611.18651",
+        "title": "Trusted financial data for agentic commerce: A multi-agent framework for credit risk, fraud detection, and secure payment decisions",
+        "url": "https://arxiv.org/abs/2611.18651",
+        "publishedAt": "2026-10-16T00:55:47Z",
+        "updatedAt": "2026-12-05T10:44:20Z",
         "categories": [
-          "cs.LG"
+          "q-fin.RM"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：evaluat, code。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“多智能体投资决策”，摘要包含可复核研究信号：evaluat, dataset, experiment。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
-        "nodeId": "FN-EVAL",
-        "selectionScore": 9.8889,
-        "theme": "financial-evaluation"
+        "nodeId": "FND-RUNTIME",
+        "selectionScore": 10.9333,
+        "theme": "multi-agent-investing"
       },
       {
         "id": "2612.05866",
         "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
         "url": "https://arxiv.org/abs/2612.05866",
         "publishedAt": "2026-12-03T15:04:17Z",
-        "updatedAt": "2026-12-03T15:04:17Z",
+        "updatedAt": "2026-12-06T03:12:29Z",
         "categories": [
           "stat.AP",
           "q-fin.TR"
@@ -172,30 +172,31 @@
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-EVAL",
-        "selectionScore": 8.9111,
+        "selectionScore": 8.9556,
         "theme": "financial-evaluation"
       },
       {
-        "id": "2612.04452",
-        "title": "Auditing the Released State of LLM-Reviewed Financial Analyses",
-        "url": "https://arxiv.org/abs/2612.04452",
-        "publishedAt": "2026-12-02T14:59:01Z",
-        "updatedAt": "2026-12-02T14:59:01Z",
+        "id": "2612.08834",
+        "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+        "url": "https://arxiv.org/abs/2612.08834",
+        "publishedAt": "2026-12-05T12:26:30Z",
+        "updatedAt": "2026-12-05T12:26:30Z",
         "categories": [
-          "cs.SE"
+          "cs.LG",
+          "cs.AI"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“投研工作流与分析师 Copilot”，摘要包含可复核研究信号：experiment。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“多智能体投资决策”，摘要包含可复核研究信号：benchmark, dataset, empirical。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
-        "nodeId": "FN-DILIGENCE",
-        "selectionScore": 8.8889,
-        "theme": "analyst-copilots"
+        "nodeId": "FND-RUNTIME",
+        "selectionScore": 8.9333,
+        "theme": "multi-agent-investing"
       }
     ],
     "coverage": {
       "recordsFetched": 100,
-      "eligibleRecords": 7,
+      "eligibleRecords": 8,
       "query": "(all:financial OR all:finance OR all:trading OR all:portfolio) AND (all:\"large language model\" OR all:LLM OR all:agentic)",
       "maxResults": 100,
       "updatedWithinDays": 90,
@@ -383,7 +384,7 @@
   "status": {
     "daily": {
       "state": "ok",
-      "attemptedAt": "2026-12-07T17:40:46Z",
+      "attemptedAt": "2026-12-08T17:18:18Z",
       "message": "arXiv metadata refreshed"
     },
     "weekly": {
