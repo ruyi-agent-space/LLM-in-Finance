@@ -137,7 +137,7 @@
     }
   },
   "daily": {
-    "selectedAt": "2026-12-08T17:18:18Z",
+    "selectedAt": "2026-12-09T19:31:00Z",
     "methodology": "公开 arXiv 查询最近更新的至多100篇候选；仅保留近90日更新、金融主题须在标题出现，或在q-fin分类摘要出现至少2种金融关键词；语言模型须在标题出现或摘要提及至少2次，并含评测/实证/代码等摘要信号的文献。排序=标题主题匹配（0–6）+验证关键词（0–4）+90日新近度（0–2）；同一方向最多2篇。规则分数不是质量、引用量或投资价值，原文结论未自动验证。",
     "items": [
       {
@@ -154,49 +154,48 @@
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FND-RUNTIME",
-        "selectionScore": 10.9333,
+        "selectionScore": 10.9111,
         "theme": "multi-agent-investing"
       },
       {
-        "id": "2612.05866",
-        "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
-        "url": "https://arxiv.org/abs/2612.05866",
-        "publishedAt": "2026-12-03T15:04:17Z",
-        "updatedAt": "2026-12-06T03:12:29Z",
+        "id": "2612.13003",
+        "title": "Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey",
+        "url": "https://arxiv.org/abs/2612.13003",
+        "publishedAt": "2026-12-08T11:47:49Z",
+        "updatedAt": "2026-12-08T11:47:49Z",
         "categories": [
-          "stat.AP",
-          "q-fin.TR"
+          "q-fin.GN"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：backtest。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：evaluat, experiment。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-EVAL",
-        "selectionScore": 8.9556,
+        "selectionScore": 9.9778,
         "theme": "financial-evaluation"
       },
       {
-        "id": "2612.08834",
-        "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
-        "url": "https://arxiv.org/abs/2612.08834",
-        "publishedAt": "2026-12-05T12:26:30Z",
-        "updatedAt": "2026-12-05T12:26:30Z",
+        "id": "2612.13402",
+        "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+        "url": "https://arxiv.org/abs/2612.13402",
+        "publishedAt": "2026-12-08T15:50:18Z",
+        "updatedAt": "2026-12-08T15:50:18Z",
         "categories": [
-          "cs.LG",
+          "cs.CL",
           "cs.AI"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“多智能体投资决策”，摘要包含可复核研究信号：benchmark, dataset, empirical。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“多智能体投资决策”，摘要包含可复核研究信号：dataset。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FND-RUNTIME",
-        "selectionScore": 8.9333,
+        "selectionScore": 8.9778,
         "theme": "multi-agent-investing"
       }
     ],
     "coverage": {
       "recordsFetched": 100,
-      "eligibleRecords": 8,
+      "eligibleRecords": 9,
       "query": "(all:financial OR all:finance OR all:trading OR all:portfolio) AND (all:\"large language model\" OR all:LLM OR all:agentic)",
       "maxResults": 100,
       "updatedWithinDays": 90,
@@ -384,7 +383,7 @@
   "status": {
     "daily": {
       "state": "ok",
-      "attemptedAt": "2026-12-08T17:18:18Z",
+      "attemptedAt": "2026-12-09T19:31:00Z",
       "message": "arXiv metadata refreshed"
     },
     "weekly": {
