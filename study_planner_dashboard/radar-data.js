@@ -137,25 +137,26 @@ window.FINANCE_RADAR = {
     }
   },
   "daily": {
-    "selectedAt": "2026-12-09T19:31:00Z",
+    "selectedAt": "2026-12-10T21:30:08Z",
     "methodology": "公开 arXiv 查询最近更新的至多100篇候选；仅保留近90日更新、金融主题须在标题出现，或在q-fin分类摘要出现至少2种金融关键词；语言模型须在标题出现或摘要提及至少2次，并含评测/实证/代码等摘要信号的文献。排序=标题主题匹配（0–6）+验证关键词（0–4）+90日新近度（0–2）；同一方向最多2篇。规则分数不是质量、引用量或投资价值，原文结论未自动验证。",
     "items": [
       {
-        "id": "2611.18651",
-        "title": "Trusted financial data for agentic commerce: A multi-agent framework for credit risk, fraud detection, and secure payment decisions",
-        "url": "https://arxiv.org/abs/2611.18651",
-        "publishedAt": "2026-10-16T00:55:47Z",
-        "updatedAt": "2026-12-05T10:44:20Z",
+        "id": "2612.14819",
+        "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
+        "url": "https://arxiv.org/abs/2612.14819",
+        "publishedAt": "2026-12-09T11:36:50Z",
+        "updatedAt": "2026-12-09T11:36:50Z",
         "categories": [
-          "q-fin.RM"
+          "cs.CL",
+          "cs.AI"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“多智能体投资决策”，摘要包含可复核研究信号：evaluat, dataset, experiment。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“财报问答与可溯源 RAG”，摘要包含可复核研究信号：evaluat, code。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
-        "nodeId": "FND-RUNTIME",
-        "selectionScore": 10.9111,
-        "theme": "multi-agent-investing"
+        "nodeId": "FND-RAG",
+        "selectionScore": 9.9778,
+        "theme": "document-rag"
       },
       {
         "id": "2612.13003",
@@ -171,7 +172,7 @@ window.FINANCE_RADAR = {
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-EVAL",
-        "selectionScore": 9.9778,
+        "selectionScore": 9.9556,
         "theme": "financial-evaluation"
       },
       {
@@ -189,13 +190,13 @@ window.FINANCE_RADAR = {
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FND-RUNTIME",
-        "selectionScore": 8.9778,
+        "selectionScore": 8.9556,
         "theme": "multi-agent-investing"
       }
     ],
     "coverage": {
       "recordsFetched": 100,
-      "eligibleRecords": 9,
+      "eligibleRecords": 5,
       "query": "(all:financial OR all:finance OR all:trading OR all:portfolio) AND (all:\"large language model\" OR all:LLM OR all:agentic)",
       "maxResults": 100,
       "updatedWithinDays": 90,
@@ -383,7 +384,7 @@ window.FINANCE_RADAR = {
   "status": {
     "daily": {
       "state": "ok",
-      "attemptedAt": "2026-12-09T19:31:00Z",
+      "attemptedAt": "2026-12-10T21:30:08Z",
       "message": "arXiv metadata refreshed"
     },
     "weekly": {
