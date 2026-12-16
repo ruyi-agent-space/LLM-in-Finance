@@ -398,9 +398,9 @@ window.FINANCE_RADAR = {
   ],
   "status": {
     "daily": {
-      "state": "ok",
-      "attemptedAt": "2026-12-14T23:40:36Z",
-      "message": "arXiv metadata refreshed"
+      "state": "error",
+      "attemptedAt": "2026-12-16T01:39:49Z",
+      "message": "公开文献源暂不可用或候选不足 (ValueError)"
     },
     "weekly": {
       "state": "ok",
