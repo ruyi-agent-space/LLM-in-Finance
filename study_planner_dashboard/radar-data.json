@@ -153,65 +153,65 @@
     }
   },
   "daily": {
-    "selectedAt": "2026-12-14T23:40:36Z",
+    "selectedAt": "2026-12-16T16:23:07Z",
     "methodology": "公开 arXiv 查询最近更新的至多100篇候选；仅保留近90日更新、金融主题须在标题出现，或在q-fin分类摘要出现至少2种金融关键词；语言模型须在标题出现或摘要提及至少2次，并含评测/实证/代码等摘要信号的文献。排序=标题主题匹配（0–6）+验证关键词（0–4）+90日新近度（0–2）；同一方向最多2篇。规则分数不是质量、引用量或投资价值，原文结论未自动验证。",
     "items": [
       {
-        "id": "2612.17914",
-        "title": "Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets",
-        "url": "https://arxiv.org/abs/2612.17914",
-        "publishedAt": "2026-12-11T03:16:19Z",
-        "updatedAt": "2026-12-11T03:16:19Z",
+        "id": "2612.23681",
+        "title": "Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks",
+        "url": "https://arxiv.org/abs/2612.23681",
+        "publishedAt": "2026-12-15T04:01:00Z",
+        "updatedAt": "2026-12-15T04:01:00Z",
         "categories": [
-          "cs.CE"
+          "cs.IR"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：evaluat, backtest。仅完成元数据与主题筛选，尚未核验实验结论。",
-        "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
-        "selectionLabel": "规则筛选 · 非质量背书",
-        "nodeId": "FN-EVAL",
-        "selectionScore": 9.9333,
-        "theme": "financial-evaluation"
-      },
-      {
-        "id": "2612.14819",
-        "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
-        "url": "https://arxiv.org/abs/2612.14819",
-        "publishedAt": "2026-12-09T11:36:50Z",
-        "updatedAt": "2026-12-09T11:36:50Z",
-        "categories": [
-          "cs.CL",
-          "cs.AI"
-        ],
-        "type": "arXiv 预印本",
-        "why": "匹配“财报问答与可溯源 RAG”，摘要包含可复核研究信号：evaluat, code。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“财报问答与可溯源 RAG”，摘要包含可复核研究信号：benchmark, code。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FND-RAG",
-        "selectionScore": 9.8889,
+        "selectionScore": 9.9778,
         "theme": "document-rag"
       },
       {
-        "id": "2612.13003",
-        "title": "Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey",
-        "url": "https://arxiv.org/abs/2612.13003",
-        "publishedAt": "2026-12-08T11:47:49Z",
-        "updatedAt": "2026-12-08T11:47:49Z",
+        "id": "2612.19943",
+        "title": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+        "url": "https://arxiv.org/abs/2612.19943",
+        "publishedAt": "2026-12-12T13:10:32Z",
+        "updatedAt": "2026-12-12T13:10:32Z",
         "categories": [
-          "q-fin.GN"
+          "cs.AI"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：evaluat, experiment。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：benchmark, evaluat。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-EVAL",
-        "selectionScore": 9.8667,
+        "selectionScore": 9.9111,
+        "theme": "financial-evaluation"
+      },
+      {
+        "id": "2612.22068",
+        "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+        "url": "https://arxiv.org/abs/2612.22068",
+        "publishedAt": "2026-12-14T11:58:26Z",
+        "updatedAt": "2026-12-14T11:58:26Z",
+        "categories": [
+          "cs.CL",
+          "cs.CE"
+        ],
+        "type": "arXiv 预印本",
+        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：benchmark, evaluat, code。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
+        "selectionLabel": "规则筛选 · 非质量背书",
+        "nodeId": "FN-EVAL",
+        "selectionScore": 7.9556,
         "theme": "financial-evaluation"
       }
     ],
     "coverage": {
       "recordsFetched": 100,
-      "eligibleRecords": 6,
+      "eligibleRecords": 5,
       "query": "(all:financial OR all:finance OR all:trading OR all:portfolio) AND (all:\"large language model\" OR all:LLM OR all:agentic)",
       "maxResults": 100,
       "updatedWithinDays": 90,
@@ -398,9 +398,9 @@
   ],
   "status": {
     "daily": {
-      "state": "error",
-      "attemptedAt": "2026-12-16T01:39:49Z",
-      "message": "公开文献源暂不可用或候选不足 (ValueError)"
+      "state": "ok",
+      "attemptedAt": "2026-12-16T16:23:07Z",
+      "message": "arXiv metadata refreshed"
     },
     "weekly": {
       "state": "ok",
