@@ -1,10 +1,129 @@
 window.FINANCE_RADAR = {
   "schemaVersion": 1,
   "weekly": {
-    "updatedAt": "2026-12-22T13:03:08Z",
+    "updatedAt": "2026-12-28T14:56:42Z",
     "windowDays": 7,
     "methodology": "5个预设精选方向，按近7日 arXiv 检索样本相关新论文数→可比7日Stars增量→累计Stars排序。论文样本上限100篇，主题按公开关键词匹配，方向可交叉；不是全领域总量或客观前五。Stars增量须有6–9天前的实测基线，首次无基线显示“待积累”。累计Stars仅作社区关注度补充，不表示论文质量或投资表现。",
     "items": [
+      {
+        "id": "financial-evaluation",
+        "title": "金融推理与能力评测",
+        "category": "Financial Reasoning and Evaluation",
+        "summary": "建立跨任务、可复现的金融评测，区分事实记忆、数值推理与真实业务能力。",
+        "repo": "The-FinAI/PIXIU",
+        "repoUrl": "https://github.com/The-FinAI/PIXIU",
+        "stars": 898,
+        "nodeId": "FN-EVAL",
+        "keywords": [
+          "benchmark",
+          "evaluation",
+          "reasoning"
+        ],
+        "paperCount": 3,
+        "starDelta": -1,
+        "recentPapers": [
+          {
+            "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+            "url": "https://arxiv.org/abs/2612.40210",
+            "publishedAt": "2026-12-24T02:45:25Z"
+          },
+          {
+            "title": "Where Should a Financial Language Model Spend Its Compute?",
+            "url": "https://arxiv.org/abs/2612.38272",
+            "publishedAt": "2026-12-23T04:00:47Z"
+          },
+          {
+            "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+            "url": "https://arxiv.org/abs/2612.39317",
+            "publishedAt": "2026-12-22T09:40:45Z"
+          }
+        ],
+        "baselineAt": "2026-12-22T13:03:08Z"
+      },
+      {
+        "id": "analyst-copilots",
+        "title": "投研工作流与分析师 Copilot",
+        "category": "Financial Research Workflow Automation",
+        "summary": "把资料检索、确定性估值计算、分析和报告串成可追溯的研究流程。",
+        "repo": "AI4Finance-Foundation/FinRobot",
+        "repoUrl": "https://github.com/AI4Finance-Foundation/FinRobot",
+        "stars": 8660,
+        "nodeId": "FN-DILIGENCE",
+        "keywords": [
+          "financial analys",
+          "financial research",
+          "valuation",
+          "report generation",
+          "copilot"
+        ],
+        "paperCount": 2,
+        "starDelta": 25,
+        "recentPapers": [
+          {
+            "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services",
+            "url": "https://arxiv.org/abs/2612.37445",
+            "publishedAt": "2026-12-22T16:43:14Z"
+          },
+          {
+            "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+            "url": "https://arxiv.org/abs/2612.39317",
+            "publishedAt": "2026-12-22T09:40:45Z"
+          }
+        ],
+        "baselineAt": "2026-12-22T13:03:08Z"
+      },
+      {
+        "id": "multi-agent-investing",
+        "title": "多智能体投资决策",
+        "category": "Multi-agent Investment Decisions",
+        "summary": "让分析、辩论与风控角色协作生成投资决策，研究重点是协作是否带来可验证的增益。",
+        "repo": "TauricResearch/TradingAgents",
+        "repoUrl": "https://github.com/TauricResearch/TradingAgents",
+        "stars": 127656,
+        "nodeId": "FND-RUNTIME",
+        "keywords": [
+          "multi-agent",
+          "multi agent",
+          "trading agent",
+          "investment decision"
+        ],
+        "paperCount": 1,
+        "starDelta": 609,
+        "recentPapers": [
+          {
+            "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+            "url": "https://arxiv.org/abs/2612.39317",
+            "publishedAt": "2026-12-22T09:40:45Z"
+          }
+        ],
+        "baselineAt": "2026-12-22T13:03:08Z"
+      },
+      {
+        "id": "domain-adaptation",
+        "title": "金融领域适配与微调",
+        "category": "Financial Domain Adaptation",
+        "summary": "用金融数据、指令微调与参数高效训练，让通用模型掌握领域术语和任务。",
+        "repo": "AI4Finance-Foundation/FinGPT",
+        "repoUrl": "https://github.com/AI4Finance-Foundation/FinGPT",
+        "stars": 21871,
+        "nodeId": "FN-RL-SFT",
+        "keywords": [
+          "fine-tun",
+          "finetun",
+          "domain adapt",
+          "financial language model"
+        ],
+        "paperCount": 1,
+        "starDelta": 28,
+        "recentPapers": [
+          {
+            "title": "Where Should a Financial Language Model Spend Its Compute?",
+            "url": "https://arxiv.org/abs/2612.38272",
+            "publishedAt": "2026-12-23T04:00:47Z"
+          }
+        ],
+        "baselineAt": "2026-12-22T13:03:08Z"
+      },
       {
         "id": "document-rag",
         "title": "财报问答与可溯源 RAG",
@@ -12,7 +131,7 @@ window.FINANCE_RADAR = {
         "summary": "在长财报、表格和跨来源数据中检索证据，生成能核验来源与口径的回答。",
         "repo": "patronus-ai/financebench",
         "repoUrl": "https://github.com/patronus-ai/financebench",
-        "stars": 405,
+        "stars": 408,
         "nodeId": "FND-RAG",
         "keywords": [
           "retrieval",
@@ -22,98 +141,18 @@ window.FINANCE_RADAR = {
           "financial report"
         ],
         "paperCount": 1,
-        "starDelta": 2,
+        "starDelta": 3,
         "recentPapers": [
           {
-            "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
-            "url": "https://arxiv.org/abs/2612.33978",
-            "publishedAt": "2026-12-21T04:14:58Z"
+            "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+            "url": "https://arxiv.org/abs/2612.40210",
+            "publishedAt": "2026-12-24T02:45:25Z"
           }
         ],
-        "baselineAt": "2026-12-14T23:40:36Z"
-      },
-      {
-        "id": "multi-agent-investing",
-        "title": "多智能体投资决策",
-        "category": "Multi-agent Investment Decisions",
-        "summary": "让分析、辩论与风控角色协作生成投资决策，研究重点是协作是否带来可验证的增益。",
-        "repo": "TauricResearch/TradingAgents",
-        "repoUrl": "https://github.com/TauricResearch/TradingAgents",
-        "stars": 127047,
-        "nodeId": "FND-RUNTIME",
-        "keywords": [
-          "multi-agent",
-          "multi agent",
-          "trading agent",
-          "investment decision"
-        ],
-        "paperCount": 0,
-        "starDelta": 696,
-        "recentPapers": [],
-        "baselineAt": "2026-12-14T23:40:36Z"
-      },
-      {
-        "id": "analyst-copilots",
-        "title": "投研工作流与分析师 Copilot",
-        "category": "Financial Research Workflow Automation",
-        "summary": "把资料检索、确定性估值计算、分析和报告串成可追溯的研究流程。",
-        "repo": "AI4Finance-Foundation/FinRobot",
-        "repoUrl": "https://github.com/AI4Finance-Foundation/FinRobot",
-        "stars": 8635,
-        "nodeId": "FN-DILIGENCE",
-        "keywords": [
-          "financial analys",
-          "financial research",
-          "valuation",
-          "report generation",
-          "copilot"
-        ],
-        "paperCount": 0,
-        "starDelta": 52,
-        "recentPapers": [],
-        "baselineAt": "2026-12-14T23:40:36Z"
-      },
-      {
-        "id": "domain-adaptation",
-        "title": "金融领域适配与微调",
-        "category": "Financial Domain Adaptation",
-        "summary": "用金融数据、指令微调与参数高效训练，让通用模型掌握领域术语和任务。",
-        "repo": "AI4Finance-Foundation/FinGPT",
-        "repoUrl": "https://github.com/AI4Finance-Foundation/FinGPT",
-        "stars": 21843,
-        "nodeId": "FN-RL-SFT",
-        "keywords": [
-          "fine-tun",
-          "finetun",
-          "domain adapt",
-          "financial language model"
-        ],
-        "paperCount": 0,
-        "starDelta": 31,
-        "recentPapers": [],
-        "baselineAt": "2026-12-14T23:40:36Z"
-      },
-      {
-        "id": "financial-evaluation",
-        "title": "金融推理与能力评测",
-        "category": "Financial Reasoning and Evaluation",
-        "summary": "建立跨任务、可复现的金融评测，区分事实记忆、数值推理与真实业务能力。",
-        "repo": "The-FinAI/PIXIU",
-        "repoUrl": "https://github.com/The-FinAI/PIXIU",
-        "stars": 899,
-        "nodeId": "FN-EVAL",
-        "keywords": [
-          "benchmark",
-          "evaluation",
-          "reasoning"
-        ],
-        "paperCount": 0,
-        "starDelta": 0,
-        "recentPapers": [],
-        "baselineAt": "2026-12-14T23:40:36Z"
+        "baselineAt": "2026-12-22T13:03:08Z"
       }
     ],
-    "windowStart": "2026-12-15T13:03:08Z",
+    "windowStart": "2026-12-21T14:56:42Z",
     "coverage": {
       "recordsFetched": 100,
       "query": "(all:financial OR all:finance OR all:trading OR all:portfolio) AND (all:\"large language model\" OR all:LLM OR all:agentic)",
@@ -121,7 +160,7 @@ window.FINANCE_RADAR = {
     }
   },
   "daily": {
-    "selectedAt": "2026-12-27T12:13:26Z",
+    "selectedAt": "2026-12-28T14:56:42Z",
     "methodology": "公开 arXiv 查询最近更新的至多100篇候选；仅保留近90日更新、金融主题须在标题出现，或在q-fin分类摘要出现至少2种金融关键词；语言模型须在标题出现或摘要提及至少2次，并含评测/实证/代码等摘要信号的文献。排序=标题主题匹配（0–6）+验证关键词（0–4）+90日新近度（0–2）；同一方向最多2篇。规则分数不是质量、引用量或投资价值，原文结论未自动验证。",
     "items": [
       {
@@ -138,7 +177,7 @@ window.FINANCE_RADAR = {
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-RL-SFT",
-        "selectionScore": 9.9111,
+        "selectionScore": 9.8889,
         "theme": "domain-adaptation"
       },
       {
@@ -156,7 +195,7 @@ window.FINANCE_RADAR = {
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-EVAL",
-        "selectionScore": 8.9333,
+        "selectionScore": 8.9111,
         "theme": "financial-evaluation"
       },
       {
@@ -174,7 +213,7 @@ window.FINANCE_RADAR = {
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-DILIGENCE",
-        "selectionScore": 8.9111,
+        "selectionScore": 8.8889,
         "theme": "analyst-copilots"
       }
     ],
@@ -368,12 +407,12 @@ window.FINANCE_RADAR = {
   "status": {
     "daily": {
       "state": "ok",
-      "attemptedAt": "2026-12-27T12:13:26Z",
+      "attemptedAt": "2026-12-28T14:56:42Z",
       "message": "arXiv metadata refreshed"
     },
     "weekly": {
       "state": "ok",
-      "attemptedAt": "2026-12-22T13:03:08Z",
+      "attemptedAt": "2026-12-28T14:56:42Z",
       "message": "Weekly paper sample and project attention refreshed"
     }
   },
@@ -459,16 +498,6 @@ window.FINANCE_RADAR = {
   ],
   "starHistory": [
     {
-      "at": "2026-11-17T14:59:49Z",
-      "stars": {
-        "TauricResearch/TradingAgents": 122929,
-        "The-FinAI/PIXIU": 896,
-        "AI4Finance-Foundation/FinRobot": 8445,
-        "AI4Finance-Foundation/FinGPT": 21585,
-        "patronus-ai/financebench": 391
-      }
-    },
-    {
       "at": "2026-11-23T16:38:32Z",
       "stars": {
         "The-FinAI/PIXIU": 895,
@@ -516,6 +545,16 @@ window.FINANCE_RADAR = {
         "AI4Finance-Foundation/FinRobot": 8635,
         "AI4Finance-Foundation/FinGPT": 21843,
         "The-FinAI/PIXIU": 899
+      }
+    },
+    {
+      "at": "2026-12-28T14:56:42Z",
+      "stars": {
+        "The-FinAI/PIXIU": 898,
+        "AI4Finance-Foundation/FinRobot": 8660,
+        "TauricResearch/TradingAgents": 127656,
+        "AI4Finance-Foundation/FinGPT": 21871,
+        "patronus-ai/financebench": 408
       }
     }
   ]
