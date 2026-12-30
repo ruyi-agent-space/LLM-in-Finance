@@ -407,8 +407,8 @@ window.FINANCE_RADAR = {
   "status": {
     "daily": {
       "state": "error",
-      "attemptedAt": "2026-12-29T14:04:38Z",
-      "message": "公开文献源暂不可用或候选不足 (HTTPError)"
+      "attemptedAt": "2026-12-30T13:15:58Z",
+      "message": "公开文献源暂不可用或候选不足 (ValueError)"
     },
     "weekly": {
       "state": "ok",
