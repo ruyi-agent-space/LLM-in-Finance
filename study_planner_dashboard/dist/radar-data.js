@@ -160,66 +160,66 @@ window.FINANCE_RADAR = {
     }
   },
   "daily": {
-    "selectedAt": "2026-12-28T14:56:42Z",
+    "selectedAt": "2026-12-31T13:34:11Z",
     "methodology": "公开 arXiv 查询最近更新的至多100篇候选；仅保留近90日更新、金融主题须在标题出现，或在q-fin分类摘要出现至少2种金融关键词；语言模型须在标题出现或摘要提及至少2次，并含评测/实证/代码等摘要信号的文献。排序=标题主题匹配（0–6）+验证关键词（0–4）+90日新近度（0–2）；同一方向最多2篇。规则分数不是质量、引用量或投资价值，原文结论未自动验证。",
     "items": [
       {
-        "id": "2612.38272",
-        "title": "Where Should a Financial Language Model Spend Its Compute?",
-        "url": "https://arxiv.org/abs/2612.38272",
-        "publishedAt": "2026-12-23T04:00:47Z",
-        "updatedAt": "2026-12-23T04:00:47Z",
-        "categories": [
-          "cs.CL"
-        ],
-        "type": "arXiv 预印本",
-        "why": "匹配“金融领域适配与微调”，摘要包含可复核研究信号：benchmark, evaluat。仅完成元数据与主题筛选，尚未核验实验结论。",
-        "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
-        "selectionLabel": "规则筛选 · 非质量背书",
-        "nodeId": "FN-RL-SFT",
-        "selectionScore": 9.8889,
-        "theme": "domain-adaptation"
-      },
-      {
-        "id": "2610.23060",
-        "title": "Same Person, Different Advice: A Test-Retest Benchmark for LLM Financial Advisers",
-        "url": "https://arxiv.org/abs/2610.23060",
-        "publishedAt": "2026-10-16T07:39:08Z",
-        "updatedAt": "2026-12-24T02:13:06Z",
+        "id": "2411.06272",
+        "title": "Golden Touchstone: A Comprehensive Bilingual Benchmark for Evaluating Financial Large Language Models",
+        "url": "https://arxiv.org/abs/2411.06272",
+        "publishedAt": "2024-11-09T20:09:11Z",
+        "updatedAt": "2026-12-30T16:48:03Z",
         "categories": [
           "cs.CL",
-          "cs.CY"
+          "cs.CE"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：benchmark。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：benchmark, evaluat, dataset。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
         "nodeId": "FN-EVAL",
-        "selectionScore": 8.9111,
+        "selectionScore": 12.0,
         "theme": "financial-evaluation"
       },
       {
-        "id": "2612.37445",
-        "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services",
-        "url": "https://arxiv.org/abs/2612.37445",
-        "publishedAt": "2026-12-22T16:43:14Z",
-        "updatedAt": "2026-12-22T16:43:14Z",
+        "id": "2612.45911",
+        "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+        "url": "https://arxiv.org/abs/2612.45911",
+        "publishedAt": "2026-12-29T04:27:27Z",
+        "updatedAt": "2026-12-29T04:27:27Z",
         "categories": [
-          "cs.GT",
-          "eess.SP"
+          "cs.AI",
+          "q-fin.PM"
         ],
         "type": "arXiv 预印本",
-        "why": "匹配“投研工作流与分析师 Copilot”，摘要包含可复核研究信号：empirical。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "why": "匹配“金融推理与能力评测”，摘要包含可复核研究信号：evaluat, dataset, experiment。仅完成元数据与主题筛选，尚未核验实验结论。",
         "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
         "selectionLabel": "规则筛选 · 非质量背书",
-        "nodeId": "FN-DILIGENCE",
-        "selectionScore": 8.8889,
-        "theme": "analyst-copilots"
+        "nodeId": "FN-EVAL",
+        "selectionScore": 11.9556,
+        "theme": "financial-evaluation"
+      },
+      {
+        "id": "2612.47992",
+        "title": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+        "url": "https://arxiv.org/abs/2612.47992",
+        "publishedAt": "2026-12-30T08:27:03Z",
+        "updatedAt": "2026-12-30T08:27:03Z",
+        "categories": [
+          "cs.AI"
+        ],
+        "type": "arXiv 预印本",
+        "why": "匹配“财报问答与可溯源 RAG”，摘要包含可复核研究信号：benchmark, evaluat。仅完成元数据与主题筛选，尚未核验实验结论。",
+        "question": "核对数据时点、强基线、消融与样本外设置；检查代码/数据是否可获得，再判断结论是否支持你的研究。",
+        "selectionLabel": "规则筛选 · 非质量背书",
+        "nodeId": "FND-RAG",
+        "selectionScore": 6.9778,
+        "theme": "document-rag"
       }
     ],
     "coverage": {
       "recordsFetched": 100,
-      "eligibleRecords": 5,
+      "eligibleRecords": 10,
       "query": "(all:financial OR all:finance OR all:trading OR all:portfolio) AND (all:\"large language model\" OR all:LLM OR all:agentic)",
       "maxResults": 100,
       "updatedWithinDays": 90,
@@ -406,9 +406,9 @@ window.FINANCE_RADAR = {
   ],
   "status": {
     "daily": {
-      "state": "error",
-      "attemptedAt": "2026-12-30T13:15:58Z",
-      "message": "公开文献源暂不可用或候选不足 (ValueError)"
+      "state": "ok",
+      "attemptedAt": "2026-12-31T13:34:11Z",
+      "message": "arXiv metadata refreshed"
     },
     "weekly": {
       "state": "ok",
